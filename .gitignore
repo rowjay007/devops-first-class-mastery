@@ -1,0 +1,29 @@
+# Secrets and local artifacts
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Kubernetes
+kubeconfig
+
+# Logs
+*.log
+
+# Practice workspaces (lab artifacts — commit notes, not temp dirs)
+phase-*/labs/practice-workspace/
